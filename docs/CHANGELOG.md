@@ -6,9 +6,9 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 ## [Unreleased]
 
-## Added
+### Added
 
-- Added python 3.15 support
+- Added Python 3.15 support.
 
 ## [0.10.0] - 2025-01-28
 
