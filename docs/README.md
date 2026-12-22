@@ -2,10 +2,10 @@
 
 [![build][build_badge]][build_url]
 [![lint][lint_badge]][lint_url]
-[![tests][tests_badge]][tests_url]
+[![test][test_badge]][test_url]
+[![docs][docs_badge]][docs_url]
 [![license][licence_badge]][licence_url]
 [![codecov][codecov_badge]][codecov_url]
-[![readthedocs][readthedocs_badge]][readthedocs_url]
 [![pypi][pypi_badge]][pypi_url]
 [![downloads][pepy_badge]][pepy_url]
 [![build automation: yam][yam_badge]][yam_url]
@@ -22,14 +22,14 @@
 [build_url]: https://github.com/spapanik/yashiro/actions/workflows/build.yml
 [lint_badge]: https://github.com/spapanik/yashiro/actions/workflows/lint.yml/badge.svg
 [lint_url]: https://github.com/spapanik/yashiro/actions/workflows/lint.yml
-[tests_badge]: https://github.com/spapanik/yashiro/actions/workflows/tests.yml/badge.svg
-[tests_url]: https://github.com/spapanik/yashiro/actions/workflows/tests.yml
+[test_badge]: https://github.com/spapanik/yashiro/actions/workflows/test.yml/badge.svg
+[test_url]: https://github.com/spapanik/yashiro/actions/workflows/test.yml
+[docs_badge]: https://github.com/spapanik/yashiro/actions/workflows/pages.yml/badge.svg
+[docs_url]: https://github.com/spapanik/yashiro/actions/workflows/pages.yml
 [licence_badge]: https://img.shields.io/pypi/l/yashiro
-[licence_url]: https://yashiro.readthedocs.io/en/stable/LICENSE/
+[licence_url]: https://spapanik.github.io/yashiro/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/yashiro/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/yashiro
-[readthedocs_badge]: https://app.readthedocs.org/projects/yashiro/badge/?version=latest
-[readthedocs_url]: https://yashiro.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/yashiro
 [pypi_url]: https://pypi.org/project/yashiro
 [pepy_badge]: https://pepy.tech/badge/yashiro
@@ -38,5 +38,5 @@
 [yam_url]: https://github.com/spapanik/yamk
 [ruff_badge]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/charliermarsh/ruff/main/assets/badge/v1.json
 [ruff_url]: https://github.com/charliermarsh/ruff
-[Documentation]: https://yashiro.readthedocs.io/en/stable/
-[Changelog]: https://yashiro.readthedocs.io/en/stable/CHANGELOG/
+[Documentation]: https://spapanik.github.io/yashiro/
+[Changelog]: https://spapanik.github.io/yashiro/CHANGELOG/
