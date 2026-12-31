@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 - Added Python 3.15 support.
 
+### Fixed
+
+- `python -m yashiro` now runs the same CLI as `yashiro`, including reporting missing templates.
+
 ## [0.10.0] - 2025-01-28
 
 ### Changed
